@@ -1,0 +1,6 @@
+# Extra packages for the EC8A OCR evaluation harness (app/ocr_eval).
+# Not needed by the API or the scrapers, so kept out of requirements.txt.
+-r requirements.txt
+anthropic>=2.14,<3
+# 4.11 still supports numpy 1.x (requirements.txt pins numpy==1.26.4)
+opencv-python-headless>=4.10,<4.12
